@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohit Plywood - Losal, Shekhawati</title>
+  <meta name="description" content="Mohit Plywood in Losal supplies plywood, sunmica, laminates, furniture raw materials, hardware fittings, Fevicol, pipes, fasteners, and bulk site delivery across Shekhawati." />
+  <style>
+    :root {
+      --ink: #201714;
+      --brown: #5b3928;
+      --walnut: #8a6046;
+      --brass: #c69228;
+      --brass-soft: #f1d58a;
+      --green: #245c35;
+      --cream: #fbf6ed;
+      --paper: #fffaf1;
+      --muted: #7c6b5d;
+      --line: rgba(70, 44, 30, .16);
+      --shadow: 0 22px 60px rgba(32, 23, 20, .14);
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button, input, select, textarea { font: inherit; }
+
+    .topbar {
+      background: var(--ink);
+      color: #f8ead4;
+      font-size: 12px;
+      letter-spacing: .03em;
+    }
+    .topbar-inner, .nav-inner, .section-inner {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    .topbar-inner {
+      min-height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .topbar strong { color: #fff; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(251, 246, 237, .92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 210px;
+    }
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(198, 146, 40, .28);
+      background: #fff;
+      object-fit: cover;
+    }
+    .brand-name {
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .brand-place {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      color: rgba(32, 23, 20, .74);
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .nav-links a:hover { color: var(--green); }
+    .nav-actions { display: flex; gap: 10px; align-items: center; }
+    .btn {
+      border: 0;
+      cursor: pointer;
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      font-weight: 900;
+      font-size: 12px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+      min-height: 44px;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--green); color: #fff; box-shadow: 0 10px 24px rgba(36, 92, 53, .22); }
+    .btn-primary:hover { background: #1d4d2b; }
+    .btn-dark { background: var(--ink); color: #fff6e6; }
+    .btn-ghost { border: 1px solid var(--line); background: rgba(255,255,255,.55); color: var(--ink); }
+    .btn-brass { background: var(--brass); color: #1c120c; }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(120deg, rgba(32,23,20,.96), rgba(69,43,28,.88)),
+        url("assets/site/shop-trust-photo.png");
+      background-size: cover;
+      background-position: center 22%;
+      color: #fff6e7;
+      min-height: calc(100vh - 114px);
+      display: flex;
+      align-items: center;
+      padding: 72px 0 42px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 120px;
+      background: linear-gradient(transparent, rgba(251,246,237,.98));
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(320px, .65fr);
+      gap: 44px;
+      align-items: end;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(241,213,138,.38);
+      color: var(--brass-soft);
+      background: rgba(0,0,0,.22);
+      padding: 8px 12px;
+      border-radius: var(--radius);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #4cd172;
+      box-shadow: 0 0 0 6px rgba(76, 209, 114, .12);
+      flex: 0 0 auto;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      margin: 22px 0 18px;
+      font-size: clamp(52px, 9vw, 116px);
+      line-height: .86;
+      letter-spacing: -.01em;
+      text-transform: uppercase;
+      max-width: 850px;
+    }
+    .hero h1 span { color: var(--brass-soft); display: block; }
+    .hero-copy {
+      max-width: 720px;
+      color: rgba(255, 246, 231, .86);
+      font-size: clamp(16px, 2vw, 20px);
+      margin-bottom: 28px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero-card {
+      background: rgba(255, 250, 241, .95);
+      color: var(--ink);
+      border: 1px solid rgba(255,255,255,.28);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .hero-card img {
+      height: 220px;
+      width: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      margin-bottom: 16px;
+    }
+    .hero-card h2 { font-size: 20px; margin-bottom: 8px; }
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .trust-mini {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 10px;
+      background: #fff;
+    }
+    .trust-mini strong { display: block; font-size: 18px; color: var(--green); line-height: 1.05; }
+    .trust-mini span { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-weight: 900; }
+
+    section { padding: 78px 0; }
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, .75fr) minmax(280px, .45fr);
+      gap: 28px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+    .section-label {
+      display: inline-block;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 950;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: clamp(34px, 5.6vw, 68px);
+      line-height: .94;
+      letter-spacing: -.02em;
+      margin-bottom: 0;
+    }
+    .section-head p, .muted { color: var(--muted); }
+
+    .quick-strip {
+      margin-top: -28px;
+      position: relative;
+      z-index: 2;
+    }
+    .quick-grid {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      overflow: hidden;
+    }
+    .quick-item {
+      padding: 20px;
+      border-right: 1px solid var(--line);
+      min-height: 112px;
+    }
+    .quick-item:last-child { border-right: 0; }
+    .quick-item strong { display: block; color: var(--brown); font-size: 18px; margin-bottom: 5px; }
+    .quick-item span { color: var(--muted); font-size: 13px; }
+
+    .product-tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .tab {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--brown);
+      border-radius: var(--radius);
+      padding: 10px 14px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+    .tab.active {
+      background: var(--ink);
+      color: #fff6e7;
+      border-color: var(--ink);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .product-card {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 20px;
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 24px rgba(32,23,20,.05);
+    }
+    .product-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .product-card h3 { margin: 0 0 8px; font-size: 21px; line-height: 1.1; }
+    .product-card p { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 30px;
+      padding: 0 9px;
+      background: rgba(198,146,40,.14);
+      color: #7d5315;
+      border-radius: var(--radius);
+      font-size: 10px;
+      font-weight: 950;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .spec-list {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: auto;
+    }
+    .spec-list span {
+      background: #f6efe3;
+      color: var(--brown);
+      border: 1px solid rgba(91,57,40,.09);
+      padding: 5px 8px;
+      border-radius: var(--radius);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, .75fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+    .panel {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: 0 12px 32px rgba(32,23,20,.06);
+      overflow: hidden;
+    }
+    .panel-pad { padding: 24px; }
+    .dark-panel {
+      background: var(--ink);
+      color: #fff6e7;
+      border-color: rgba(255,255,255,.08);
+    }
+    .dark-panel p { color: rgba(255,246,231,.72); }
+    .swatch-board {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .swatch {
+      aspect-ratio: 1 / 1;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,.22);
+      background: var(--swatch);
+      position: relative;
+      overflow: hidden;
+    }
+    .swatch::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,.18), transparent 42%, rgba(0,0,0,.15));
+    }
+
+    .quote-section {
+      background:
+        linear-gradient(rgba(36,92,53,.92), rgba(32,23,20,.94)),
+        url("assets/site/sikar-district.png") center / cover;
+      color: #fff6e7;
+    }
+    .estimator {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(340px, .7fr);
+      gap: 18px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    label {
+      display: block;
+      font-size: 11px;
+      font-weight: 950;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: rgba(255,246,231,.78);
+      margin-bottom: 7px;
+    }
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: var(--radius);
+      min-height: 48px;
+      padding: 12px;
+      background: rgba(255,255,255,.08);
+      color: #fff;
+      outline: none;
+    }
+    select option { color: #111; background: #fff; }
+    textarea { min-height: 92px; resize: vertical; }
+    input::placeholder, textarea::placeholder { color: rgba(255,255,255,.45); }
+    .estimate-summary {
+      background: rgba(255,255,255,.94);
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .summary-line strong { color: var(--ink); }
+    .grand {
+      font-size: 28px;
+      color: var(--green);
+      font-weight: 950;
+      line-height: 1;
+    }
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 12px 0 0;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: minmax(320px, .8fr) minmax(0, 1fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+    .map-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+      object-position: center;
+    }
+    .town-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+      margin-top: 20px;
+    }
+    .town {
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      padding: 11px;
+      background: rgba(255,255,255,.06);
+      color: #fff1d2;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .program {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .program h3 { margin-bottom: 10px; }
+    .program ul {
+      margin: 16px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .program li {
+      padding-left: 18px;
+      position: relative;
+    }
+    .program li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .65em;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--brass);
+    }
+
+    .proof-band {
+      background: var(--paper);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .proof-grid {
+      display: grid;
+      grid-template-columns: .75fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .proof-grid img {
+      border-radius: var(--radius);
+      max-height: 520px;
+      object-fit: cover;
+      width: 100%;
+      object-position: center 16%;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+    }
+    .steps {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .step {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 12px;
+      align-items: start;
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      background: var(--green);
+      color: #fff;
+      border-radius: var(--radius);
+      font-weight: 950;
+    }
+    .step strong { display: block; margin-bottom: 3px; }
+    .step span { color: var(--muted); font-size: 14px; }
+
+    .whatsapp-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .wa-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 170px;
+      justify-content: space-between;
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .wa-card h3 { margin: 0; font-size: 17px; }
+    .wa-card p { color: var(--muted); font-size: 13px; margin-bottom: 0; }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    details {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 950;
+      color: var(--brown);
+    }
+    details p {
+      color: var(--muted);
+      margin: 12px 0 0;
+      font-size: 14px;
+    }
+
+    .contact {
+      background: var(--ink);
+      color: #fff6e7;
+      padding-bottom: 28px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(320px, .8fr);
+      gap: 28px;
+      align-items: start;
+    }
+    .contact-card {
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.06);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-top: 14px;
+    }
+    .contact-card span {
+      display: block;
+      color: rgba(255,246,231,.58);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-weight: 950;
+      margin-bottom: 4px;
+    }
+    .contact-card strong { font-size: 20px; }
+    .contact img {
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,.12);
+      max-height: 430px;
+      object-fit: cover;
+      width: 100%;
+    }
+    footer {
+      color: rgba(255,246,231,.54);
+      font-size: 12px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      margin-top: 48px;
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .float-wa {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 30;
+      background: #1f9d4a;
+      color: #fff;
+      border-radius: var(--radius);
+      box-shadow: 0 16px 42px rgba(31,157,74,.34);
+      padding: 14px 16px;
+      font-size: 12px;
+      font-weight: 950;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .hero-grid, .section-head, .split, .estimator, .service-grid, .proof-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .quick-grid, .product-grid, .program-grid, .whatsapp-grid, .faq-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .map-card img { min-height: 320px; }
+    }
+    @media (max-width: 640px) {
+      .topbar-inner { justify-content: center; text-align: center; }
+      .nav-inner {
+        min-height: auto;
+        padding: 12px 0;
+        align-items: stretch;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .brand { width: 100%; min-width: 0; }
+      .nav-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+      }
+      .nav-actions .btn {
+        padding: 10px 8px;
+        min-height: 40px;
+        font-size: 10px;
+        white-space: normal;
+        text-align: center;
+      }
+      .hero { padding-top: 48px; }
+      .hero-card img { height: 180px; }
+      .quick-grid, .product-grid, .program-grid, .whatsapp-grid, .faq-grid, .form-grid, .town-grid {
+        grid-template-columns: 1fr;
+      }
+      .quick-item { border-right: 0; border-bottom: 1px solid var(--line); }
+      .quick-item:last-child { border-bottom: 0; }
+      .trust-row { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+      .float-wa { left: 16px; right: 16px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>Losal showroom open all week for carpenters, contractors, builders and homeowners</span>
+      <span><strong>Call:</strong> 94131 62532 / 89550 71642</span>
+    </div>
+  </div>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="Mohit Plywood home">
+        <img class="brand-mark" src="assets/site/mohit-logo.png" alt="Mohit Plywood logo" />
+        <div>
+          <div class="brand-name">Mohit Plywood</div>
+          <div class="brand-place">Losal - Shekhawati</div>
+        </div>
+      </a>
+      <div class="nav-links" aria-label="Primary navigation">
+        <a href="#products">Products</a>
+        <a href="#quote">Estimate</a>
+        <a href="#areas">Service Areas</a>
+        <a href="#partners">Trade Program</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="tel:9413162532">Call Now</a>
+        <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=918955071642&text=Hello%20Mohit%20Plywood%2C%20I%20want%20to%20check%20stock%20and%20rates." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="section-inner hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Plywood, Sunmica, Fittings and Furniture Raw Materials</div>
+          <h1>Mohit <span>Plywood</span></h1>
+          <p class="hero-copy">Losal ka trusted plywood and furniture-material hub. Commercial plywood, marine plywood, block board, MDF, laminates, Fevicol, screws, hinges, handles, pipes and bulk construction supply across Shekhawati.</p>
+          <div class="hero-actions">
+            <a class="btn btn-brass" href="#quote">Create Estimate</a>
+            <a class="btn btn-ghost" href="#products">View Products</a>
+            <a class="btn btn-dark" href="https://maps.google.com/?q=Mohit+Plywood+Losal+Sikar" target="_blank" rel="noopener">Open Map</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Mohit Plywood trust card">
+          <img src="assets/site/shop-trust-photo.png" alt="Customer trust moment inside Mohit Plywood shop" />
+          <h2>Real shop. Real stock. Fast guidance.</h2>
+          <p class="muted">Bring your room size, carpenter list, or site requirement. We help match grade, thickness, finish and budget before billing.</p>
+          <div class="trust-row">
+            <div class="trust-mini"><strong>10+</strong><span>Years local trust</span></div>
+            <div class="trust-mini"><strong>32</strong><span>Sq ft sheet logic</span></div>
+            <div class="trust-mini"><strong>2</strong><span>Direct phone lines</span></div>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <section class="quick-strip" aria-label="Quick business highlights">
+      <div class="section-inner quick-grid">
+        <div class="quick-item"><strong>Full Material Range</strong><span>Plywood, boards, laminates, adhesives, hardware, pipes and fasteners.</span></div>
+        <div class="quick-item"><strong>Builder Pricing</strong><span>Bulk order rates for sites, contractors and regular carpenters.</span></div>
+        <div class="quick-item"><strong>Site Delivery</strong><span>Dispatch planning for Losal, Sikar and surrounding Shekhawati routes.</span></div>
+        <div class="quick-item"><strong>WhatsApp First</strong><span>Send list, photos or measurements and get a fast practical response.</span></div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Showroom Catalogue</span>
+            <h2>Everything a carpenter or builder needs in one place.</h2>
+          </div>
+          <p>Filter by category and send an enquiry from the estimate section. Keep hardware as a product line, but the public brand stays clean: Mohit Plywood.</p>
+        </div>
+
+        <div class="product-tabs" role="tablist" aria-label="Product categories">
+          <button class="tab active" data-filter="all" type="button">All</button>
+          <button class="tab" data-filter="plywood" type="button">Plywood</button>
+          <button class="tab" data-filter="laminates" type="button">Laminates</button>
+          <button class="tab" data-filter="hardware" type="button">Fittings</button>
+          <button class="tab" data-filter="adhesives" type="button">Adhesives</button>
+          <button class="tab" data-filter="pipes" type="button">Pipes</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="plywood">
+            <div>
+              <div class="product-top"><h3>Commercial Plywood</h3><span class="badge">Daily Seller</span></div>
+              <p>For wardrobes, furniture, shelves, partitions and general interior work.</p>
+            </div>
+            <div class="spec-list"><span>4mm-25mm</span><span>8x4</span><span>MR Grade</span></div>
+          </article>
+          <article class="product-card" data-category="plywood">
+            <div>
+              <div class="product-top"><h3>Marine / BWP Plywood</h3><span class="badge">Premium</span></div>
+              <p>Better choice for kitchen, bathroom, damp wall, outdoor and long-life furniture work.</p>
+            </div>
+            <div class="spec-list"><span>IS:710</span><span>Waterproof</span><span>Kitchen</span></div>
+          </article>
+          <article class="product-card" data-category="plywood">
+            <div>
+              <div class="product-top"><h3>Block Board, MDF and Particle Board</h3><span class="badge">Workshop</span></div>
+              <p>Board options for doors, panels, CNC work, budget furniture and modular jobs.</p>
+            </div>
+            <div class="spec-list"><span>Doors</span><span>CNC</span><span>Panels</span></div>
+          </article>
+          <article class="product-card" data-category="laminates">
+            <div>
+              <div class="product-top"><h3>Sunmica and Laminates</h3><span class="badge">Design Range</span></div>
+              <p>Woodgrain, matte, glossy, marble, fabric, metallic, digital and soft-touch finishes.</p>
+            </div>
+            <div class="spec-list"><span>0.8mm</span><span>1.0mm</span><span>1.2mm</span></div>
+          </article>
+          <article class="product-card" data-category="hardware">
+            <div>
+              <div class="product-top"><h3>Hinges, Handles and Locks</h3><span class="badge">High Repeat</span></div>
+              <p>Soft-close hinges, drawer channels, cabinet handles, mortice locks and fittings.</p>
+            </div>
+            <div class="spec-list"><span>Kitchen</span><span>Wardrobe</span><span>Door</span></div>
+          </article>
+          <article class="product-card" data-category="adhesives">
+            <div>
+              <div class="product-top"><h3>Fevicol and Adhesives</h3><span class="badge">Must Stock</span></div>
+              <p>SH, Marine, HeatX, synthetic resin, silicone sealant and PVC solvents.</p>
+            </div>
+            <div class="spec-list"><span>1kg-50kg</span><span>Wood</span><span>Laminate</span></div>
+          </article>
+          <article class="product-card" data-category="hardware">
+            <div>
+              <div class="product-top"><h3>Screws and Fasteners</h3><span class="badge">Margin Item</span></div>
+              <p>Wood screws, drywall screws, nails, anchors, fitting kits and box quantities.</p>
+            </div>
+            <div class="spec-list"><span>Box</span><span>Loose</span><span>Bulk</span></div>
+          </article>
+          <article class="product-card" data-category="pipes">
+            <div>
+              <div class="product-top"><h3>Pipes and Plumbing Fittings</h3><span class="badge">Site Add-on</span></div>
+              <p>CPVC, UPVC, SWR, solvent joints, ball valves and brass threaded fittings.</p>
+            </div>
+            <div class="spec-list"><span>CPVC</span><span>UPVC</span><span>Valves</span></div>
+          </article>
+          <article class="product-card" data-category="plywood">
+            <div>
+              <div class="product-top"><h3>Cutting and Bulk Orders</h3><span class="badge">Service</span></div>
+              <p>Bring exact measurement lists for sheet planning, wastage control and site supply.</p>
+            </div>
+            <div class="spec-list"><span>Measurement</span><span>Dispatch</span><span>Bulk</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof-band">
+      <div class="section-inner split">
+        <div class="panel dark-panel panel-pad">
+          <span class="section-label" style="color: var(--brass-soft);">Sunmica Spotlight</span>
+          <h2>Make the customer choose faster with full design confidence.</h2>
+          <p>Keep best-moving laminate sheets ready for display: woodgrain, matte solid, marble, fabric, high-gloss and soft-touch. For every carpenter order, suggest matching handles, adhesive and screws to improve bill value.</p>
+          <div class="swatch-board" aria-label="Laminate swatches">
+            <div class="swatch" style="--swatch: linear-gradient(45deg,#6d3d1f,#bd8755,#4a2717);"></div>
+            <div class="swatch" style="--swatch: linear-gradient(45deg,#f7f3ea,#bbb0a1,#fff);"></div>
+            <div class="swatch" style="--swatch: linear-gradient(45deg,#202020,#777,#121212);"></div>
+            <div class="swatch" style="--swatch: linear-gradient(45deg,#315342,#9ab68b,#20372c);"></div>
+          </div>
+        </div>
+        <div class="panel panel-pad">
+          <span class="section-label">Sales System</span>
+          <h2>From phone enquiry to final bill.</h2>
+          <div class="steps">
+            <div class="step"><div class="step-num">1</div><div><strong>Receive list on WhatsApp</strong><span>Customer sends material names, room size or carpenter list.</span></div></div>
+            <div class="step"><div class="step-num">2</div><div><strong>Suggest correct grade</strong><span>Commercial, waterproof, marine, MDF or laminate as per use.</span></div></div>
+            <div class="step"><div class="step-num">3</div><div><strong>Estimate and confirm stock</strong><span>Share approximate bill, delivery timing and payment terms.</span></div></div>
+            <div class="step"><div class="step-num">4</div><div><strong>Dispatch or pickup</strong><span>Keep customer informed and record follow-up for repeat orders.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section" id="quote">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-label" style="color: var(--brass-soft);">B2B Estimate Engine</span>
+            <h2>Create a quick material estimate and send it to Mohit Plywood.</h2>
+          </div>
+          <p style="color: rgba(255,246,231,.78);">Rates here are placeholders for enquiry conversion. Final rates should be confirmed by stock, brand, thickness, supplier cost and current market price.</p>
+        </div>
+
+        <div class="estimator">
+          <div class="panel dark-panel panel-pad">
+            <form id="quoteForm">
+              <div class="form-grid">
+                <div>
+                  <label for="customerName">Customer / Business Name</label>
+                  <input id="customerName" type="text" placeholder="e.g. Ramesh Carpentry" />
+                </div>
+                <div>
+                  <label for="customerRole">Customer Type</label>
+                  <select id="customerRole">
+                    <option>Carpenter</option>
+                    <option>Builder</option>
+                    <option>Contractor</option>
+                    <option>Homeowner</option>
+                    <option>Interior Designer</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="productSelect">Material</label>
+                  <select id="productSelect"></select>
+                </div>
+                <div>
+                  <label for="variantSelect">Variant</label>
+                  <select id="variantSelect"></select>
+                </div>
+                <div>
+                  <label for="quantityInput">Quantity</label>
+                  <input id="quantityInput" type="number" min="1" value="10" />
+                </div>
+                <div>
+                  <label for="discountInput">Trade Discount %</label>
+                  <input id="discountInput" type="number" min="0" max="25" value="0" />
+                </div>
+              </div>
+              <div style="margin-top: 14px;">
+                <label for="notesInput">Site / Requirement Notes</label>
+                <textarea id="notesInput" placeholder="Mention delivery village, room size, sheet thickness, or urgent requirement."></textarea>
+              </div>
+            </form>
+          </div>
+          <aside class="estimate-summary">
+            <h3 style="margin: 0 0 12px; font-size: 24px;">Estimate Preview</h3>
+            <div class="summary-line"><span>Selected item</span><strong id="summaryItem">-</strong></div>
+            <div class="summary-line"><span>Rate</span><strong id="summaryRate">-</strong></div>
+            <div class="summary-line"><span>Subtotal</span><strong id="summarySubtotal">-</strong></div>
+            <div class="summary-line"><span>Discount</span><strong id="summaryDiscount">-</strong></div>
+            <div class="summary-line"><span>GST reference</span><strong id="summaryGst">-</strong></div>
+            <div style="display:flex; justify-content:space-between; gap:16px; align-items:end; margin-top:18px;">
+              <span class="muted" style="font-weight:900;">Estimated total</span>
+              <span class="grand" id="summaryTotal">-</span>
+            </div>
+            <p class="note">Final bill depends on brand, actual stock, loading, cutting, transport and current market rate.</p>
+            <div style="display:grid; gap:10px; margin-top:18px;">
+              <button class="btn btn-primary" id="sendQuoteBtn" type="button">Send Estimate on WhatsApp</button>
+              <a class="btn btn-ghost" style="background:#fff;" href="tel:8955071642">Call 89550 71642</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Shekhawati Reach</span>
+            <h2>Losal base, regional supply ambition.</h2>
+          </div>
+          <p>Your existing map assets show a clear expansion route: start strong around Losal and Sikar district, then build planned dispatch routes for Fatehpur, Laxmangarh, Nawalgarh, Jhunjhunu and Churu corridors.</p>
+        </div>
+
+        <div class="service-grid">
+          <div class="panel map-card">
+            <img src="assets/site/shekhawati-region.png" alt="Shekhawati region map for Mohit Plywood service planning" />
+          </div>
+          <div class="panel dark-panel panel-pad">
+            <span class="section-label" style="color: var(--brass-soft);">Active Corridors</span>
+            <h2 style="font-size: clamp(30px,4.6vw,54px);">Serve villages with route discipline, not random delivery.</h2>
+            <p>Promote reliable service areas publicly, and internally track delivery date, vehicle, loading person, customer phone and payment status.</p>
+            <div class="town-grid">
+              <div class="town">Losal</div>
+              <div class="town">Sikar</div>
+              <div class="town">Fatehpur</div>
+              <div class="town">Laxmangarh</div>
+              <div class="town">Nawalgarh</div>
+              <div class="town">Jhunjhunu</div>
+              <div class="town">Churu</div>
+              <div class="town">Sujangarh</div>
+              <div class="town">Didwana</div>
+              <div class="town">Nechwa</div>
+              <div class="town">Ramgarh</div>
+              <div class="town">Nearby Villages</div>
+            </div>
+            <a class="btn btn-brass" style="margin-top:22px;" href="https://maps.google.com/?q=Mohit+Plywood+Losal+Sikar" target="_blank" rel="noopener">View Google Map</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partners" class="proof-band">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Trade Growth Programs</span>
+            <h2>Make carpenters and builders repeat customers.</h2>
+          </div>
+          <p>A good plywood business grows through repeat carpenters, contractors, site owners and local village references. Build systems around those relationships.</p>
+        </div>
+        <div class="program-grid">
+          <article class="program">
+            <h3>Carpenter Partner Desk</h3>
+            <p class="muted">For regular sutars who influence homeowners and decide material lists.</p>
+            <ul>
+              <li>Sample display support</li>
+              <li>Regular product-rate updates</li>
+              <li>Referral tracking</li>
+              <li>Fast WhatsApp quotation</li>
+            </ul>
+          </article>
+          <article class="program">
+            <h3>Builder Bulk Accounts</h3>
+            <p class="muted">For contractors and sites that need quantity, timing and clear payment terms.</p>
+            <ul>
+              <li>Bulk sheet planning</li>
+              <li>Delivery scheduling</li>
+              <li>GST bill support</li>
+              <li>Credit limit discipline</li>
+            </ul>
+          </article>
+          <article class="program">
+            <h3>Village Expansion List</h3>
+            <p class="muted">For reaching new customers outside Losal without wasting time and fuel.</p>
+            <ul>
+              <li>Village-wise customer list</li>
+              <li>WhatsApp broadcast labels</li>
+              <li>Route-based delivery days</li>
+              <li>Local review collection</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner proof-grid">
+        <img src="assets/site/shop-trust-photo.png" alt="Inside Mohit Plywood showroom with product display" />
+        <div>
+          <span class="section-label">Brand Trust</span>
+          <h2>Use real shop proof everywhere customers decide.</h2>
+          <p class="muted">Your shop photo should not sit only as a screenshot. Use it on Google Business Profile, WhatsApp catalog, website hero, payment follow-up messages and local posts. Real store images beat generic posters for trust.</p>
+          <div class="steps">
+            <div class="step"><div class="step-num">G</div><div><strong>Google Business</strong><span>Add shop, product rack, laminate sheet, plywood stack and billing counter photos.</span></div></div>
+            <div class="step"><div class="step-num">W</div><div><strong>WhatsApp Catalog</strong><span>Create items with clear names: Marine Plywood 18mm, Fevicol SH, Soft-Close Hinges, Laminates.</span></div></div>
+            <div class="step"><div class="step-num">R</div><div><strong>Reviews</strong><span>Ask regular carpenters and builders for short reviews after successful delivery.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-label">WhatsApp Shortcuts</span>
+            <h2>Make enquiry easy for every customer type.</h2>
+          </div>
+          <p>Customers should not think what to type. These buttons create ready-made WhatsApp messages.</p>
+        </div>
+        <div class="whatsapp-grid">
+          <a class="wa-card" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=918955071642&text=Hello%20Mohit%20Plywood%2C%20I%20need%20plywood%20rates%20for%20furniture%20work.">
+            <div><h3>Plywood Rate</h3><p>For commercial, waterproof, marine, MDF, block board.</p></div><span class="btn btn-primary">Send</span>
+          </a>
+          <a class="wa-card" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=918955071642&text=Hello%20Mohit%20Plywood%2C%20I%20want%20sunmica%20and%20laminate%20designs%20for%20my%20project.">
+            <div><h3>Sunmica Designs</h3><p>For kitchens, wardrobes, TV units and office furniture.</p></div><span class="btn btn-primary">Send</span>
+          </a>
+          <a class="wa-card" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=918955071642&text=Hello%20Mohit%20Plywood%2C%20I%20am%20a%20carpenter%20and%20want%20regular%20material%20rates.">
+            <div><h3>Carpenter Account</h3><p>For repeat rates, fittings, glue and material lists.</p></div><span class="btn btn-primary">Send</span>
+          </a>
+          <a class="wa-card" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=918955071642&text=Hello%20Mohit%20Plywood%2C%20I%20need%20bulk%20site%20delivery%20for%20construction%20material.">
+            <div><h3>Bulk Delivery</h3><p>For contractors, builders and site dispatch planning.</p></div><span class="btn btn-primary">Send</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Customer Questions</span>
+            <h2>Clear answers create faster decisions.</h2>
+          </div>
+        </div>
+        <div class="faq-grid">
+          <details open>
+            <summary>Which plywood should I use for kitchen?</summary>
+            <p>Use waterproof or marine/BWP grade for wet areas. For dry wardrobes, commercial plywood may be enough depending on budget and usage.</p>
+          </details>
+          <details>
+            <summary>Do you sell only plywood?</summary>
+            <p>No. Mohit Plywood also supplies laminates, hardware fittings, Fevicol, screws, pipes and furniture raw materials.</p>
+          </details>
+          <details>
+            <summary>Can contractors get bulk rates?</summary>
+            <p>Yes. Send the material list, quantity and site location on WhatsApp. Final rate depends on brand, quantity, stock and payment terms.</p>
+          </details>
+          <details>
+            <summary>Do you deliver outside Losal?</summary>
+            <p>Delivery can be planned for nearby areas and Shekhawati routes based on order size, vehicle availability and payment confirmation.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-inner">
+        <div class="contact-grid">
+          <div>
+            <span class="section-label" style="color: var(--brass-soft);">Visit or Call</span>
+            <h2>Mohit Plywood, Losal.</h2>
+            <p style="color: rgba(255,246,231,.76); max-width: 680px;">For best results, send a photo of your old bill, carpenter list, room measurement or desired laminate style before visiting. We will help you prepare a practical material plan.</p>
+            <div class="contact-card"><span>Phone 1</span><strong><a href="tel:9413162532">94131 62532</a></strong></div>
+            <div class="contact-card"><span>Phone 2 / WhatsApp</span><strong><a href="tel:8955071642">89550 71642</a></strong></div>
+            <div class="contact-card"><span>GSTIN</span><strong>08AGYPA4042N1ZY</strong></div>
+            <div class="contact-card"><span>Address</span><strong>Near Dedraj Govt. School, Didwana Road, Losal, Sikar District, Rajasthan</strong></div>
+            <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:18px;">
+              <a class="btn btn-brass" href="https://api.whatsapp.com/send?phone=918955071642&text=Hello%20Mohit%20Plywood%2C%20I%20am%20coming%20to%20the%20shop%20and%20want%20to%20check%20material%20availability." target="_blank" rel="noopener">Message on WhatsApp</a>
+              <a class="btn btn-ghost" style="color:#fff6e7; border-color: rgba(255,255,255,.18);" href="https://maps.google.com/?q=Mohit+Plywood+Losal+Sikar" target="_blank" rel="noopener">Open Directions</a>
+            </div>
+          </div>
+          <img src="assets/site/location-map.png" alt="Location route map for Losal, Sikar and nearby trade routes" />
+        </div>
+        <footer>
+          <span>© <span id="year"></span> Mohit Plywood. GSTIN: 08AGYPA4042N1ZY. All rights reserved.</span>
+          <span>Plywood, laminates, fittings, Fevicol, pipes and furniture raw materials in Losal and Shekhawati.</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <a class="float-wa" href="https://api.whatsapp.com/send?phone=918955071642&text=Hello%20Mohit%20Plywood%2C%20I%20visited%20your%20website%20and%20want%20rates." target="_blank" rel="noopener">WhatsApp Mohit Plywood</a>
+
+  <script>
+    const phone = "918955071642";
+    const products = [
+      {
+        name: "Marine / BWP Plywood",
+        unit: "sq ft",
+        variants: [
+          { label: "18mm BWP reference", rate: 125 },
+          { label: "12mm BWP reference", rate: 96 },
+          { label: "6mm BWP reference", rate: 62 }
+        ]
+      },
+      {
+        name: "Commercial Plywood",
+        unit: "sq ft",
+        variants: [
+          { label: "18mm MR reference", rate: 82 },
+          { label: "12mm MR reference", rate: 58 },
+          { label: "6mm MR reference", rate: 38 }
+        ]
+      },
+      {
+        name: "Sunmica / Laminate Sheet",
+        unit: "sheet",
+        variants: [
+          { label: "Standard 0.8mm", rate: 950 },
+          { label: "Designer 1.0mm", rate: 1650 },
+          { label: "Premium 1.2mm", rate: 2400 }
+        ]
+      },
+      {
+        name: "Fevicol SH",
+        unit: "kg",
+        variants: [
+          { label: "1kg pack", rate: 325 },
+          { label: "5kg pack", rate: 290 },
+          { label: "20kg bucket", rate: 265 }
+        ]
+      },
+      {
+        name: "Soft-Close Hinge",
+        unit: "piece",
+        variants: [
+          { label: "Standard hinge", rate: 95 },
+          { label: "Hydraulic soft-close", rate: 155 },
+          { label: "Premium clip-on", rate: 180 }
+        ]
+      },
+      {
+        name: "Drawer Channel",
+        unit: "set",
+        variants: [
+          { label: "12 inch", rate: 380 },
+          { label: "16 inch", rate: 450 },
+          { label: "20 inch", rate: 550 }
+        ]
+      }
+    ];
+
+    const productSelect = document.getElementById("productSelect");
+    const variantSelect = document.getElementById("variantSelect");
+    const quantityInput = document.getElementById("quantityInput");
+    const discountInput = document.getElementById("discountInput");
+    const customerName = document.getElementById("customerName");
+    const customerRole = document.getElementById("customerRole");
+    const notesInput = document.getElementById("notesInput");
+
+    function formatInr(value) {
+      return "Rs. " + Math.round(value).toLocaleString("en-IN");
+    }
+
+    function populateProducts() {
+      productSelect.innerHTML = products.map((product, index) => `<option value="${index}">${product.name}</option>`).join("");
+      populateVariants();
+    }
+
+    function populateVariants() {
+      const product = products[Number(productSelect.value)];
+      variantSelect.innerHTML = product.variants.map((variant, index) => `<option value="${index}">${variant.label} - ${formatInr(variant.rate)} / ${product.unit}</option>`).join("");
+      updateEstimate();
+    }
+
+    function getEstimate() {
+      const product = products[Number(productSelect.value)];
+      const variant = product.variants[Number(variantSelect.value)];
+      const qty = Math.max(1, Number(quantityInput.value) || 1);
+      const discountPercent = Math.max(0, Math.min(25, Number(discountInput.value) || 0));
+      const subtotal = qty * variant.rate;
+      const discount = subtotal * discountPercent / 100;
+      const taxable = subtotal - discount;
+      const gst = taxable * 0.18;
+      const total = taxable + gst;
+      return { product, variant, qty, discountPercent, subtotal, discount, gst, total };
+    }
+
+    function updateEstimate() {
+      const estimate = getEstimate();
+      document.getElementById("summaryItem").textContent = `${estimate.product.name} - ${estimate.variant.label}`;
+      document.getElementById("summaryRate").textContent = `${formatInr(estimate.variant.rate)} / ${estimate.product.unit}`;
+      document.getElementById("summarySubtotal").textContent = formatInr(estimate.subtotal);
+      document.getElementById("summaryDiscount").textContent = estimate.discountPercent ? `-${formatInr(estimate.discount)} (${estimate.discountPercent}%)` : "Rs. 0";
+      document.getElementById("summaryGst").textContent = formatInr(estimate.gst);
+      document.getElementById("summaryTotal").textContent = formatInr(estimate.total);
+    }
+
+    function sendEstimate() {
+      const estimate = getEstimate();
+      const name = customerName.value.trim() || "Customer";
+      const role = customerRole.value;
+      const notes = notesInput.value.trim() || "No extra notes";
+      const message = [
+        "*MOHIT PLYWOOD - MATERIAL ENQUIRY*",
+        "GSTIN: 08AGYPA4042N1ZY",
+        "",
+        `Customer: ${name}`,
+        `Type: ${role}`,
+        "",
+        `Material: ${estimate.product.name}`,
+        `Variant: ${estimate.variant.label}`,
+        `Quantity: ${estimate.qty} ${estimate.product.unit}`,
+        `Reference Rate: ${formatInr(estimate.variant.rate)} / ${estimate.product.unit}`,
+        `Subtotal: ${formatInr(estimate.subtotal)}`,
+        `Discount: ${estimate.discountPercent}% (${formatInr(estimate.discount)})`,
+        `GST Reference: ${formatInr(estimate.gst)}`,
+        `Estimated Total: ${formatInr(estimate.total)}`,
+        "",
+        `Notes: ${notes}`,
+        "",
+        "Please confirm current stock, final rate and delivery/pickup timing."
+      ].join("\\n");
+      window.open(`https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`, "_blank");
+    }
+
+    document.querySelectorAll(".tab").forEach((button) => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach((tab) => tab.classList.remove("active"));
+        button.classList.add("active");
+        const filter = button.dataset.filter;
+        document.querySelectorAll(".product-card").forEach((card) => {
+          card.style.display = filter === "all" || card.dataset.category === filter ? "" : "none";
+        });
+      });
+    });
+
+    [productSelect, variantSelect, quantityInput, discountInput].forEach((element) => {
+      element.addEventListener("input", updateEstimate);
+      element.addEventListener("change", element === productSelect ? populateVariants : updateEstimate);
+    });
+    document.getElementById("sendQuoteBtn").addEventListener("click", sendEstimate);
+    document.getElementById("year").textContent = new Date().getFullYear();
+    populateProducts();
+  </script>
+</body>
+</html>

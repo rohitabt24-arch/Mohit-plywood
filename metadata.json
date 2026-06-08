@@ -1,0 +1,6 @@
+{
+  "name": "Mohit Plywood",
+  "description": "Premium supplier of high-quality plywood, designer hardware, luxury laminates, pipes, and furniture raw materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

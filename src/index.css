@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Natural Tones Palette mapping */
+  --color-brand-cream: #FDFCFB;
+  --color-brand-beige: #F5F2ED;
+  --color-brand-tint: #F9F7F5;
+  --color-brand-dark: #2C1E18;
+  --color-brand-wood: #5D4037;
+  --color-brand-tan: #8D6E63;
+  --color-brand-moss: #2D5A27;
+  --color-brand-stone: #3E362E;
+  --color-brand-slate: #70645C;
+  --color-brand-border: #EBE6E1;
+}
+
+@layer utilities {
+  .clip-diagonal {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+  }
+}
+
+html, body {
+  font-family: var(--font-sans);
+  background-color: #FDFCFB;
+  color: #3E362E;
+  scroll-behavior: smooth;
+}
+
+/* Custom subtle scrollbar in matching tone */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F7F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #EBE6E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8D6E63;
+}
